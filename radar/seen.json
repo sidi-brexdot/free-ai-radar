@@ -1,0 +1,170 @@
+[
+ {
+  "key": "deepgram.com",
+  "url": "https://deepgram.com",
+  "title": "Deepgram",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "assemblyai.com",
+  "url": "https://assemblyai.com",
+  "title": "AssemblyAI",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "openrouter.ai",
+  "url": "https://openrouter.ai",
+  "title": "OpenRouter",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "aistudio.google.com",
+  "url": "https://aistudio.google.com",
+  "title": "Google AI Studio (Gemini)",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "groq.com",
+  "url": "https://groq.com",
+  "title": "Groq",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "cerebras.ai",
+  "url": "https://cerebras.ai",
+  "title": "Cerebras",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "cohere.com",
+  "url": "https://cohere.com",
+  "title": "Cohere",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/aipmandy/freetoken",
+  "url": "https://github.com/AIPMAndy/FreeToken",
+  "title": "Freebuff",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "kilo.ai",
+  "url": "https://kilo.ai",
+  "title": "Kilo Gateway",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "endpoints.ai.cloud.ovh.net",
+  "url": "https://endpoints.ai.cloud.ovh.net",
+  "title": "OVHcloud AI Endpoints",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "learn.chatgpt.com/docs/pricing",
+  "url": "https://learn.chatgpt.com/docs/pricing",
+  "title": "Codex في تطبيق ChatGPT",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "codeassist.google",
+  "url": "https://codeassist.google",
+  "title": "Gemini Code Assist",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/openai/codex",
+  "url": "https://github.com/openai/codex",
+  "title": "Codex CLI",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "pages.cloudflare.com",
+  "url": "https://pages.cloudflare.com",
+  "title": "Cloudflare Pages / Workers",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "pages.github.com",
+  "url": "https://pages.github.com",
+  "title": "GitHub Pages",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "netlify.com",
+  "url": "https://netlify.com",
+  "title": "Netlify",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "vercel.com",
+  "url": "https://vercel.com",
+  "title": "Vercel Hobby",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "railway.com",
+  "url": "https://railway.com",
+  "title": "Railway Free",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "aiven.io/free-postgresql-database",
+  "url": "https://aiven.io/free-postgresql-database",
+  "title": "Aiven PostgreSQL",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "prisma.io/postgres",
+  "url": "https://www.prisma.io/postgres",
+  "title": "Prisma Postgres",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "layerbase.com/db/postgresql",
+  "url": "https://layerbase.com/db/postgresql",
+  "title": "Layerbase",
+  "category": "radar",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ }
+]

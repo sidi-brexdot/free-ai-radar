@@ -1,0 +1,40 @@
+{
+  "window_hours": 30,
+  "hn_queries": [
+    "free AI credits",
+    "free API credits",
+    "free LLM API",
+    "free GPU",
+    "free VPS",
+    "free hosting",
+    "free database",
+    "free developer tools",
+    "免费 API 额度",
+    "试用 大模型 API",
+    "無料 API クレジット",
+    "gratuit API IA crédits",
+    "gratis API IA créditos"
+  ],
+  "github_queries": [
+    "free llm api",
+    "free ai api",
+    "awesome free ai",
+    "free hosting",
+    "free database",
+    "free tier no credit card"
+  ],
+  "curated": [
+    "ripienaar/free-for-dev",
+    "RitOnchain/awesome-free-ai-apis",
+    "OuterSpacee/free-ai-apis",
+    "KhairallahA/awesome-free-ai",
+    "jtig37/free-llm-api-resources",
+    "YoannDev90/awesome-free-ai-api",
+    "abbosaliboev/free-ai-bible",
+    "amardeeplakshkar/awesome-free-llm-apis"
+  ],
+  "devto_tags": ["ai", "free", "devops", "webdev"],
+  "qiita_queries": ["AI 無料", "API 無料", "クレジット 無料"],
+  "mastodon_tags": ["freeai", "freellm", "ai", "freebies"],
+  "telegram_channels": ["FreeAI_API"]
+}
