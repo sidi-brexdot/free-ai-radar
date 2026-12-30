@@ -7,6 +7,7 @@ Optional delivery: Telegram, when TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are se
 Usage: python3 pipeline.py --drive ~/.capy/drive/project-freeaidayli [--hours 32] [--verify 25] [--out report.md]
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -45,7 +46,8 @@ CAT_AR = {"ai-api": "واجهات الذكاء الاصطناعي والأرصد
           "database": "قواعد البيانات", "gpu": "وحدات GPU ودفاتر", "devtools": "أدوات المطورين"}
 BLOCK = re.compile(r"privacy policy|terms of (service|use)|^live terms$|^terms$|^pricing$|^login$|^sign\s*in$|"
                    r"^docs?$|^documentation$|^github$|^readme$|^license$|^contribut|^back to top$|^source$|"
-                   r"^website$|^link$", re.I)
+                   r"^website$|^link$|^tiers?$|^models?$|^requirements?$|^status$|^searchable directory$|"
+                   r"^free-tier rules$|^check each model|^cheapllm|changelog", re.I)
 
 
 def category(text):
@@ -60,6 +62,34 @@ def clean(s):
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)
     s = re.sub(r"\s{2,}", " ", s).strip(" -|·")
     return s
+
+
+_ar_cache_path = None
+_ar_cache = {}
+
+
+def to_ar(text):
+    """Translate a short description to Arabic (free Google endpoint), cached on disk."""
+    if not text or text == "—":
+        return text
+    key = hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+    if key in _ar_cache and _ar_cache[key]:
+        return _ar_cache[key]
+    out = ""
+    for attempt in range(3):
+        try:
+            url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
+                {"client": "gtx", "sl": "auto", "tl": "ar", "dt": "t", "q": text})
+            res = json.loads(C.fetch(url, 12))
+            out = "".join(seg[0] for seg in res[0] if seg and seg[0]).strip()
+            if out:
+                break
+        except Exception:
+            pass
+        time.sleep(1.5 * (attempt + 1))
+    if out:
+        _ar_cache[key] = out
+    return out or text
 
 
 def verify(url):
@@ -79,6 +109,10 @@ OFFER_PHRASE = re.compile(
     r"(free|gratis|gratuito|gratuit|無料|免费|免費|무료|kostenlos)[^.|]{0,55}"
     r"(credit|token|tier|trial|plan|\bapi\b|hosting|database|gpu|server|quota|usage|limit|额度|クレジット|試用|offer|giveaway|forever|always)"
     r"|(credit|token|tier|trial|api key)[^.|]{0,45}(free|gratis|gratuito|gratuit|無料|免费|免費|무료)", re.I)
+
+SOURCE_AR = {"curated": "قائمة مرجعية", "github": "GitHub", "hackernews": "Hacker News", "dev.to": "Dev.to",
+            "producthunt": "Product Hunt", "qiita": "Qiita (يابان)", "zenn": "Zenn (يابان)", "v2ex": "V2EX (الصين)",
+            "mastodon": "Mastodon", "telegram": "تيليجرام"}
 
 NOISE = re.compile(r"free game|game codes?|genshin|promo code|giveaway|discount|coupon|voucher|referral|"
                    r"\.gam(e|ing)\b|magical kitties|CDK|住宅 IP|送 10 个", re.I)
@@ -161,6 +195,22 @@ def main():
     for c in picked[a.verify:]:
         c["card"] = "❓"
 
+    global _ar_cache, _ar_cache_path
+    _ar_cache_path = os.path.join(drive, "radar", "ar_cache.json")
+    if os.path.exists(_ar_cache_path):
+        try:
+            _ar_cache = json.load(open(_ar_cache_path, encoding="utf-8"))
+        except Exception:
+            _ar_cache = {}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        descs = list(ex.map(lambda c: to_ar(describe(c) or "—"), picked))
+    for c, d in zip(picked, descs):
+        c["desc_ar"] = d
+    try:
+        json.dump(_ar_cache, open(_ar_cache_path, "w", encoding="utf-8"), ensure_ascii=False)
+    except Exception:
+        pass
+
     today = time.strftime("%Y-%m-%d", time.gmtime())
     lines = [f"# تقرير العروض المجانية — {today}", "",
              f"> جولة آلية · نافذة {int(a.hours)} ساعة · {data['total_scored']} مرشحاً مُقيّماً · {len(picked)} عرضاً "
@@ -183,13 +233,17 @@ def main():
                   "|---|---|---|---|---|"]
         for c in rows:
             title = pretty_title(c["title"])
-            snippet = (describe(c) or "—").replace("|", "/")
-            lines.append(f"| [{title}]({c['url']}) | {snippet} | {c.get('card', '❓')} | {c['source'].split(':')[0]} | {c.get('lang', 'en')} |")
+            snippet = (c.get("desc_ar") or describe(c) or "—").replace("|", "/")
+            if len(snippet) > 170:
+                snippet = snippet[:170].rsplit(" ", 1)[0] + "…"
+            src = c["source"].split(":")[0]
+            lines.append(f"| [{title}]({c['url']}) | {snippet} | {c.get('card', '❓')} | {SOURCE_AR.get(src, src)} | {c.get('lang', 'en')} |")
         lines.append("")
 
     lines += ["## ملاحظات", "",
               "- ✅ تعني أن صفحة المزوّد نفسها تقول «لا حاجة إلى بطاقة»؛ ❓ تعني أن ذلك لم يُعثر عليه في الصفحة (راجعها قبل التسجيل).",
-              "- المصادر الآلية: Hacker News، GitHub، قوائم مرجعية، Dev.to، Product Hunt، Qiita، Zenn، V2EX، Mastodon، تيليجرام."]
+              "- المصادر الآلية: Hacker News، GitHub، قوائم مرجعية، Dev.to، Product Hunt، Qiita، Zenn، V2EX، Mastodon، تيليجرام.",
+              "- عمود «ما تحصل عليه» مترجم آلياً إلى العربية من وصف المزوّد؛ عند الشك افتح الرابط الأصلي."]
     failed = [s["name"] for s in data.get("sources", []) if not s.get("ok")]
     if failed:
         lines.append("- مصادر فشلت في هذه الجولة: " + "، ".join(failed))
