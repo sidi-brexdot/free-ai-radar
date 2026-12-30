@@ -92,17 +92,73 @@ def to_ar(text):
     return out or text
 
 
+MODEL_RE = re.compile(
+    r"(?:[\w.\-]+/)?(gpt-[0-9o][\w.\-]*|o[1-4]-(?:mini|pro|preview)|claude-[\w.\-]+|gemini-[\w.\-]+|"
+    r"gemma-[\w.\-]+|llama-?[0-9][\w.\-]*|qwen[0-9][\w.\-]*|qwen-?[a-z0-9][\w.\-]*|"
+    r"deepseek-[\w.\-]+|mistral-[\w.\-]+|mixtral[\w.\-]*|phi-[0-9][\w.\-]*|grok-[\w.\-]+|"
+    r"kimi-[\w.\-]+|glm-[0-9][\w.\-]*|command-[\w.\-]+|nova-[\w.\-]+|sonar[\w.\-]*|"
+    r"whisper[\w.\-]*|flux[\w.\-]*|stable-diffusion[\w.\-]*|text-embedding-[\w.\-]+|"
+    r"deepgram-[\w.\-]+|eleven[\w.\-]*|llama-[\w.\-]+|cerebras-[\w.\-]+)", re.I)
+
+
+KNOWN_ORGS = {"meta-llama", "x-ai", "mistralai", "deepseek", "openai", "google", "qwen", "nvidia", "moonshotai",
+              "cohere", "anthropic", "microsoft", "amazon", "perplexity", "nousresearch", "liquid", "z-ai", "thudm",
+              "baichuan", "01-ai", "ai21", "alibaba", "ibm-granite", "sambanova", "groq", "together", "zhipu"}
+FAMILY_WORDS = ("gpt", "claude", "gemini", "gemma", "llama", "qwen", "deepseek", "mistral", "mixtral", "phi", "grok",
+                "kimi", "glm", "command", "nova", "sonar", "whisper", "flux", "stable-diffusion", "text-embedding",
+                "minimax", "ernie", "hunyuan", "doubao", "seed", "coder", "embed", "rerank")
+
+
+def extract_models(text):
+    found, order = {}, []
+    for m in MODEL_RE.finditer(text or ""):
+        raw = m.group(0).strip(".,;:`)\"'")
+        raw = raw.split(":")[0].rstrip("-")
+        if "/" in raw:
+            org, _, name = raw.partition("/")
+            if org.lower() not in KNOWN_ORGS:
+                raw = name
+        low = raw.lower()
+        if len(raw) < 4 or len(raw) > 48:
+            continue
+        fam = next((f for f in FAMILY_WORDS if low.startswith(f)), None)
+        if not fam:
+            continue
+        rest = low[len(fam):]
+        if rest and rest[0] not in "-.0123456789":
+            continue
+        if rest or fam in ("gpt", "o1", "o3", "o4"):
+            if not any(ch.isdigit() for ch in raw) and fam not in ("whisper", "flux", "sonar"):
+                continue
+        if "_" in low or re.search(r"\.(svg|png|jpe?g|js|css|json|woff2?)$", low) or re.search(r"[a-z]{2,}[0-9a-f]{6,}", low):
+            continue
+        if any(b in low for b in ("how-", "alternative", "compare", "models/", "docs/", "blog/")):
+            continue
+        if low.endswith("-for-free") or low.startswith(("eleven", "deepgram")):
+            continue
+        ikey = re.sub(r"[^a-z0-9]", "", low)
+        if ikey in found:
+            prev = found[ikey]
+            if ("." in raw and "." not in prev) or sum(c.isupper() for c in raw) > sum(c.isupper() for c in prev):
+                found[ikey] = raw
+            continue
+        found[ikey] = raw
+        order.append(ikey)
+    return [found[k] for k in order][:6]
+
+
 def verify(url):
-    """Fetch the provider page and look for an explicit no-card statement."""
+    """Fetch the provider page, check for a no-card statement and list the free models it names."""
     try:
-        page = C.fetch(url, 10)
+        page = C.fetch(url, 10)[:400000]
     except Exception:
-        return "❓"
+        return {"card": "❓", "models": []}
+    card = "❓"
     if NOCARD_PAT.search(page):
-        return "✅"
-    if re.search(r"credit\s*card\s+(is\s+)?required|card\s+required|يجب.*بطاقة|要信用卡|カードが必要", page, re.I):
-        return "💳"
-    return "❓"
+        card = "✅"
+    elif re.search(r"credit\s*card\s+(is\s+)?required|card\s+required|يجب.*بطاقة|要信用卡|カードが必要", page, re.I):
+        card = "💳"
+    return {"card": card, "models": extract_models(page)}
 
 
 OFFER_PHRASE = re.compile(
@@ -191,9 +247,14 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as ex:
         verdicts = list(ex.map(lambda c: verify(c["url"]), picked[: a.verify]))
     for c, v in zip(picked[: a.verify], verdicts):
-        c["card"] = v
+        c["card"] = v["card"]
+        c["models"] = v["models"]
     for c in picked[a.verify:]:
         c["card"] = "❓"
+        c["models"] = []
+    for c in picked:
+        if not c.get("models"):
+            c["models"] = extract_models(c.get("snippet") or "")
 
     global _ar_cache, _ar_cache_path
     _ar_cache_path = os.path.join(drive, "radar", "ar_cache.json")
@@ -229,21 +290,23 @@ def main():
         if not rows:
             continue
         lines += [f"## {CAT_AR[cat]}", "",
-                  "| العرض | ما تحصل عليه | بطاقة بنكية | المصدر | اللغة |",
-                  "|---|---|---|---|---|"]
+                  "| العرض | ما تحصل عليه | النماذج المتاحة | بطاقة بنكية | المصدر | اللغة |",
+                  "|---|---|---|---|---|---|"]
         for c in rows:
             title = pretty_title(c["title"])
             snippet = (c.get("desc_ar") or describe(c) or "—").replace("|", "/")
             if len(snippet) > 170:
                 snippet = snippet[:170].rsplit(" ", 1)[0] + "…"
+            models = "، ".join(f"`{m}`" for m in c.get("models", [])[:6]) or "غير مذكورة في الصفحة"
             src = c["source"].split(":")[0]
-            lines.append(f"| [{title}]({c['url']}) | {snippet} | {c.get('card', '❓')} | {SOURCE_AR.get(src, src)} | {c.get('lang', 'en')} |")
+            lines.append(f"| [{title}]({c['url']}) | {snippet} | {models} | {c.get('card', '❓')} | {SOURCE_AR.get(src, src)} | {c.get('lang', 'en')} |")
         lines.append("")
 
     lines += ["## ملاحظات", "",
               "- ✅ تعني أن صفحة المزوّد نفسها تقول «لا حاجة إلى بطاقة»؛ ❓ تعني أن ذلك لم يُعثر عليه في الصفحة (راجعها قبل التسجيل).",
               "- المصادر الآلية: Hacker News، GitHub، قوائم مرجعية، Dev.to، Product Hunt، Qiita، Zenn، V2EX، Mastodon، تيليجرام.",
-              "- عمود «ما تحصل عليه» مترجم آلياً إلى العربية من وصف المزوّد؛ عند الشك افتح الرابط الأصلي."]
+              "- عمود «ما تحصل عليه» مترجم آلياً إلى العربية من وصف المزوّد؛ عند الشك افتح الرابط الأصلي.",
+              "- عمود «النماذج المتاحة» يستخرج أسماء النماذج المذكورة في صفحة المزوّد أو المصدر؛ «غير مذكورة في الصفحة» تعني أن الصفحة لم تُسمِّ نماذج (راجع الصفحة فقد تتغير القائمة)."]
     failed = [s["name"] for s in data.get("sources", []) if not s.get("ok")]
     if failed:
         lines.append("- مصادر فشلت في هذه الجولة: " + "، ".join(failed))
