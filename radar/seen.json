@@ -550,5 +550,77 @@
   "category": "coding",
   "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
+ },
+ {
+  "key": "fireworks.ai",
+  "url": "https://fireworks.ai",
+  "title": "Fireworks AI",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "stability.ai",
+  "url": "https://stability.ai",
+  "title": "Stability AI",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "speechmatics.com",
+  "url": "https://www.speechmatics.com",
+  "title": "Speechmatics",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "gladia.io",
+  "url": "https://www.gladia.io",
+  "title": "Gladia",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "unrealspeech.com",
+  "url": "https://unrealspeech.com",
+  "title": "Unreal Speech",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "voyageai.com",
+  "url": "https://voyageai.com",
+  "title": "Voyage AI",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "jina.ai",
+  "url": "https://jina.ai",
+  "title": "Jina AI",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "nomic.ai",
+  "url": "https://nomic.ai",
+  "title": "Nomic",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "pixazo.ai/api/pricing-plan",
+  "url": "https://www.pixazo.ai/api/pricing-plan",
+  "title": "Pixazo AI",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
  }
 ]
