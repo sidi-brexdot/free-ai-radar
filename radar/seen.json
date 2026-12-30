@@ -166,5 +166,261 @@
   "category": "radar",
   "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/devanimecx/free-ai-agent-stack",
+  "url": "https://github.com/DevAnimecx/free-ai-agent-stack",
+  "title": "DevAnimecx/free-ai-agent-stack",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/amardeeplakshkar/awesome-free-llm-apis",
+  "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+  "title": "amardeeplakshkar/awesome-free-llm-apis",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/boxforai/boxfor",
+  "url": "https://github.com/boxforai/boxfor",
+  "title": "boxforai/boxfor",
+  "category": "database",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "aceituno.io",
+  "url": "https://aceituno.io",
+  "title": "Aceituno",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "alphai.io/developers",
+  "url": "https://alphai.io/developers",
+  "title": "AlphaAI",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "anyhook.net",
+  "url": "https://anyhook.net",
+  "title": "AnyHook",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "apiverve.com",
+  "url": "https://apiverve.com",
+  "title": "APIVerve",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "appaigateway.com",
+  "url": "https://appaigateway.com/",
+  "title": "App AI Gateway",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "beliq.eu",
+  "url": "https://beliq.eu",
+  "title": "Beliq",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "deepl.com",
+  "url": "https://deepl.com",
+  "title": "DeepL",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "freeinference.org",
+  "url": "https://freeinference.org",
+  "title": "FreeInference",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "kado.so",
+  "url": "https://kado.so/",
+  "title": "Kado",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "llm.kiwi/pricing",
+  "url": "https://llm.kiwi/pricing",
+  "title": "LLM.kiwi",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "logfare.ai",
+  "url": "https://logfare.ai",
+  "title": "Logfare",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "nlpcloud.com",
+  "url": "https://nlpcloud.com/",
+  "title": "NLP Cloud",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/open-free-llm-api/awesome-freellm-apis",
+  "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+  "title": "open-free-llm-api/awesome-freellm-apis",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/mvalentsev/awesome-free-ai-coding",
+  "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+  "title": "mvalentsev/awesome-free-ai-coding",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/plankanban/planka",
+  "url": "https://github.com/plankanban/planka",
+  "title": "plankanban/planka",
+  "category": "hosting",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "dev.to/myusernameis_ai/free-cicd-alternatives-to-github-actions-in-2026-real-free-tiers-no-hype-5d8j",
+  "url": "https://dev.to/myusernameis_ai/free-cicd-alternatives-to-github-actions-in-2026-real-free-tiers-no-hype-5d8j",
+  "title": "Free CI/CD Alternatives to GitHub Actions in 2026 (Real Free Tiers, No",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "dev.to/myusernameis_ai/5-free-developer-infrastructure-services-that-genuinely-save-you-money-in-2026-33j1",
+  "url": "https://dev.to/myusernameis_ai/5-free-developer-infrastructure-services-that-genuinely-save-you-money-in-2026-33j1",
+  "title": "5 Free Developer Infrastructure Services That Genuinely Save You Money",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "dev.to/yusea/how-cloudflare-workers-free-limits-actually-work-is-100k-requests-a-day-enough-3691",
+  "url": "https://dev.to/yusea/how-cloudflare-workers-free-limits-actually-work-is-100k-requests-a-day-enough-3691",
+  "title": "How Cloudflare Workers' free limits actually work: is 100k requests a ",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "dev.to/abhijais1/free-postgres-hosting-in-2026-every-free-tier-and-where-each-one-stops-2490",
+  "url": "https://dev.to/abhijais1/free-postgres-hosting-in-2026-every-free-tier-and-where-each-one-stops-2490",
+  "title": "Free Postgres hosting in 2026: every free tier and where each one stop",
+  "category": "database",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "dev.to/madhavsharma99/free-model-aero-engine-plans-review-zero-cost-blueprint-for-hobbyists-1aan",
+  "url": "https://dev.to/madhavsharma99/free-model-aero-engine-plans-review-zero-cost-blueprint-for-hobbyists-1aan",
+  "title": "Free Model Aero Engine Plans Review: Zero‑Cost Blueprint for Hobbyists",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "img.shields.io/badge/last_verified-2026--12--10-1f7a5a?style=flat-square",
+  "url": "https://img.shields.io/badge/last_verified-2026--12--10-1f7a5a?style=flat-square",
+  "title": "![Verified",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "deepinfra.com",
+  "url": "https://deepinfra.com",
+  "title": "DeepInfra",
+  "category": "hosting",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "sambanova.ai",
+  "url": "https://sambanova.ai",
+  "title": "SambaNova",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "diffbot.com",
+  "url": "https://diffbot.com",
+  "title": "Diffbot",
+  "category": "hosting",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "dash.cloudflare.com",
+  "url": "https://dash.cloudflare.com/",
+  "title": "Cloudflare Workers AI",
+  "category": "hosting",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "cheapllm.shop",
+  "url": "https://cheapllm.shop",
+  "title": "cheapllm.shop",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "vercel.com/ai-gateway/models?freetier=true",
+  "url": "https://vercel.com/ai-gateway/models?freeTier=true",
+  "title": "Vercel AI Gateway",
+  "category": "hosting",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "abbosaliboev.github.io/free-ai-bible/catalog",
+  "url": "https://abbosaliboev.github.io/free-ai-bible/catalog.html",
+  "title": "searchable directory",
+  "category": "hosting",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "docs.routeway.ai/getting-started/models",
+  "url": "https://docs.routeway.ai/getting-started/models",
+  "title": "tiers",
+  "category": "devtools",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
  }
 ]
