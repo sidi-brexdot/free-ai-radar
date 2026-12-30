@@ -422,5 +422,133 @@
   "category": "devtools",
   "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
+ },
+ {
+  "key": "plugsky.com",
+  "url": "https://plugsky.com/",
+  "title": "Plugsky",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "requesty.ai",
+  "url": "https://requesty.ai/",
+  "title": "Requesty",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "pinin.ai",
+  "url": "https://pinin.ai/",
+  "title": "Pinin – Photo restoration, colorization and repair",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "zoho.com",
+  "url": "https://www.zoho.com",
+  "title": "Zoho",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "deployment.io",
+  "url": "https://deployment.io",
+  "title": "deployment.io",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "parsivex.com",
+  "url": "https://www.parsivex.com",
+  "title": "Parsivex",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "apify.com",
+  "url": "https://www.apify.com/",
+  "title": "Apify",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "apitemplate.io",
+  "url": "https://apitemplate.io",
+  "title": "APITemplate.io",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "assetfeed.com/models",
+  "url": "https://assetfeed.com/models",
+  "title": "AssetFeed",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "brave.com/search/api",
+  "url": "https://brave.com/search/api/",
+  "title": "Brave Search API",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "browse.ai",
+  "url": "https://www.browse.ai",
+  "title": "Browse AI",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "calendarific.com",
+  "url": "https://calendarific.com",
+  "title": "Calendarific",
+  "category": "ai-api",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "novita.ai",
+  "url": "https://novita.ai",
+  "title": "Novita AI",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "kling.ai",
+  "url": "https://kling.ai",
+  "title": "Kling AI",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "docs.sea-lion.ai/guides/inferencing/api",
+  "url": "https://docs.sea-lion.ai/guides/inferencing/api",
+  "title": "SEA-LION API",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "key": "aquadevs.com/plan",
+  "url": "https://aquadevs.com/plan",
+  "title": "AquaDevs",
+  "category": "coding",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
  }
 ]
