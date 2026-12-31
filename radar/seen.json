@@ -622,5 +622,85 @@
   "category": "coding",
   "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
+ },
+ {
+  "key": "github.com/yanstd888/free-ai-api",
+  "url": "https://github.com/yanstd888/free-ai-api",
+  "title": "yanstd888/free-ai-api",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240",
+  "url": "https://dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240",
+  "title": "A free bot host fills up: what the queue means, and how to plan around",
+  "category": "hosting",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m",
+  "url": "https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m",
+  "title": "Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent To",
+  "category": "hosting",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "udio.com",
+  "url": "https://udio.com",
+  "title": "Udio",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "firecrawl.dev",
+  "url": "https://firecrawl.dev",
+  "title": "Firecrawl",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "console.groq.com",
+  "url": "https://console.groq.com",
+  "title": "Groq",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "raon.krafton.ai/en",
+  "url": "https://raon.krafton.ai/en/",
+  "title": "KRAFTON Raon",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "merkium.nl/pricing",
+  "url": "https://www.merkium.nl/pricing",
+  "title": "Merkium",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "docs.mixlayer.com/credits-and-limits",
+  "url": "https://docs.mixlayer.com/credits-and-limits",
+  "title": "Mixlayer",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "key": "docs.plamo.preferredai.jp/en/pricing",
+  "url": "https://docs.plamo.preferredai.jp/en/pricing",
+  "title": "PLaMo API (Preferred Networks)",
+  "category": "ai-api",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
  }
 ]
