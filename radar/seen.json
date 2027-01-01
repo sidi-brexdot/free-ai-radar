@@ -702,5 +702,85 @@
   "category": "ai-api",
   "first_seen": "2026-12-31",
   "last_seen": "2026-12-31"
+ },
+ {
+  "key": "github.com/jehanpatel/free-tier-cascade",
+  "url": "https://github.com/JehanPatel/free-tier-cascade",
+  "title": "free-tier-cascade - Cascades Open-AI compatible across free LLM",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "github.com/panxunying/ai-coding-welfare",
+  "url": "https://github.com/panxunying/ai-coding-welfare",
+  "title": "panxunying/ai-coding-welfare",
+  "category": "coding",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "physionlabs.ai/nexcloud/icml",
+  "url": "https://physionlabs.ai/nexcloud/icml",
+  "title": "Free 5k hosted training credits",
+  "category": "hosting",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "routeway.ai",
+  "url": "https://routeway.ai/",
+  "title": "Routeway",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "sensenova.cn/token-plan",
+  "url": "https://www.sensenova.cn/token-plan",
+  "title": "SenseNova (SenseTime)",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "siliconflow.cn/pricing",
+  "url": "https://www.siliconflow.cn/pricing",
+  "title": "SiliconFlow",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "thinkingmachines.ai/tinker/pricing",
+  "url": "https://thinkingmachines.ai/tinker/pricing/",
+  "title": "Tinker (Thinking Machines Lab)",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "supertoken.id",
+  "url": "https://supertoken.id",
+  "title": "SuperToken",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "tokenharbor.ai",
+  "url": "https://tokenharbor.ai/",
+  "title": "TokenHarbor",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "key": "x-apikey.com/free-token",
+  "url": "https://x-apikey.com/free-token",
+  "title": "X-APIKEY",
+  "category": "ai-api",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
  }
 ]
