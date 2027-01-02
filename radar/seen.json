@@ -782,5 +782,85 @@
   "category": "ai-api",
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01"
+ },
+ {
+  "key": "dev.to/smastergg/i-actually-claimed-152-free-tiers-without-a-credit-card-heres-what-the-limits-really-are-2kgc",
+  "url": "https://dev.to/smastergg/i-actually-claimed-152-free-tiers-without-a-credit-card-heres-what-the-limits-really-are-2kgc",
+  "title": "I actually claimed 152 free tiers without a credit card",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "github.com/j8c2026/ai-free-tier-dataset-mcp",
+  "url": "https://github.com/j8c2026/ai-free-tier-dataset-mcp",
+  "title": "j8c2026/ai-free-tier-dataset-mcp",
+  "category": "database",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "qiita.com/yanstd888/items/86cdcef00cb6a1f520fa",
+  "url": "https://qiita.com/yanstd888/items/86cdcef00cb6a1f520fa",
+  "title": "無料のAIツールとAPI情報をどう追うか：AICLUB IDの情報収集と技術Q&A",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "github.com/wynx1123/ai-welfare-hub",
+  "url": "https://github.com/wynx1123/ai-welfare-hub",
+  "title": "wynx1123/ai-welfare-hub",
+  "category": "coding",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "mistral.ai",
+  "url": "https://mistral.ai",
+  "title": "Mistral AI",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "ai.google.dev/gemini-api/docs/available-regions",
+  "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+  "title": "Check available regions →",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "console.groq.com/docs/rate-limits",
+  "url": "https://console.groq.com/docs/rate-limits",
+  "title": "free plan limits by model",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "clod.io/free-cheap-ai",
+  "url": "https://clod.io/free-cheap-ai",
+  "title": "free tier details",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "ai.trxenergy.vip/llms.txt",
+  "url": "https://ai.trxenergy.vip/llms.txt",
+  "title": "documented in llms.txt",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "key": "tokenharbor.ai/models?category=free",
+  "url": "https://tokenharbor.ai/models?category=free",
+  "title": "Token Harbor",
+  "category": "ai-api",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
  }
 ]
